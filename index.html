@@ -1,0 +1,555 @@
+
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KOMPAK Volume 1 </title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f2f5fa;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background: #17365d;
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+header p {
+    line-height: 1.8;
+}
+
+/* MENU */
+nav {
+    background: #102743;
+    padding: 17px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+/* BERANDA */
+.hero {
+    background: linear-gradient(
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.6)
+    ), url('foto-kompak.jpg');
+
+    background-size: cover;
+    background-position: center;
+    padding: 110px 20px;
+    text-align: center;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    line-height: 1.8;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* UMUM */
+section {
+    padding: 55px 10%;
+}
+
+section h2 {
+    color: #17365d;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+section p {
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* PROFIL NARASUMBER */
+.profil {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    box-shadow: 0 3px 12px #ccc;
+}
+
+.profil img {
+    width: 230px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.profil h3 {
+    color: #17365d;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.profil p {
+    margin-bottom: 10px;
+}
+
+/* KARTU */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    width: 250px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+.card h3 {
+    color: #17365d;
+    margin-bottom: 12px;
+}
+
+/* WAWANCARA */
+.question {
+    background: white;
+    padding: 25px;
+    margin-bottom: 18px;
+    border-left: 5px solid #17365d;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+.question h3 {
+    color: #17365d;
+    margin-bottom: 12px;
+}
+
+.question p {
+    line-height: 1.8;
+}
+
+/* GALERI */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    justify-content: center;
+}
+
+.gallery img {
+    width: 280px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+/* WEBSITE PRODI */
+.website-prodi {
+    background: #eaf2ff;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+.website-prodi h2 {
+    color: #17365d;
+    margin-bottom: 15px;
+}
+
+.website-prodi p {
+    text-align: center;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.website-prodi a {
+    display: inline-block;
+    background: #17365d;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.website-prodi a:hover {
+    background: #102743;
+}
+
+/* FOOTER */
+footer {
+    background: #17365d;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 1.8;
+}
+
+/* RESPONSIVE */
+@media(max-width:700px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    section {
+        padding: 35px 6%;
+    }
+
+    .profil {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profil img {
+        width: 200px;
+        height: 230px;
+    }
+
+    .gallery img {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>Narasumber KOMPAK</h1>
+    <p>Kompetisi Matematika Pelajar Kepulauan</p>
+    <p>Program Studi Pendidikan Matematika</p>
+    <p>PSDKU Universitas Pattimura Kabupaten Maluku Barat Daya</p>
+</header>
+
+<!-- MENU -->
+<nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#profil">Narasumber</a>
+    <a href="#tentang">Tentang</a>
+    <a href="#wawancara">Wawancara</a>
+    <a href="#tujuan">Tujuan</a>
+    <a href="#galeri">Dokumentasi</a>
+</nav>
+
+<!-- BERANDA -->
+<div class="hero" id="beranda">
+    <h2>SELAMAT DATANG</h2>
+    <h3> Peserta KOMPAK Volume 1</h3>
+
+    <p>
+        Mengenal lebih dekat kegiatan Kompetisi Matematika
+        Pelajar Kepulauan (KOMPAK) melalui wawancara bersama
+        salah satu panitia, yaitu Sindi Laitera.
+    </p>
+</div>
+
+<!-- PROFIL NARASUMBER -->
+<section id="profil">
+    <h2>Profil Narasumber KOMPAK</h2>
+
+    <div class="profil">
+        <img src="sindi.jpg" alt="Foto Sindi Laitera">
+
+        <div>
+            <h3>Sindi Laitera</h3>
+            <p><b>NARASUMBER WAWANCARA</b></p>
+
+            <p>
+                Sindi Laitera merupakan salah satu panitia
+                dalam kegiatan Kompetisi Matematika Pelajar
+                Kepulauan (KOMPAK) Volume 1.
+            </p>
+
+            <p>
+                Melalui wawancara ini, kita dapat mengenal
+                pengalaman, serta kesan dan pesan
+                selama terlibat dalam kegiatan KOMPAK.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- TENTANG KOMPAK -->
+<section id="tentang">
+    <h2>Tentang KOMPAK Volume 1</h2>
+
+    <p>
+        KOMPAK merupakan singkatan dari Kompetisi Matematika
+        Pelajar Kepulauan. Kegiatan ini diselenggarakan oleh
+        Program Studi Pendidikan Matematika PSDKU Universitas
+        Pattimura Kabupaten Maluku Barat Daya.
+    </p>
+
+    <br>
+
+    <p>
+        Kegiatan ini menjadi wadah bagi para pelajar tingkat
+        SMP untuk mengembangkan kemampuan, meningkatkan
+        semangat belajar, serta menumbuhkan kecintaan
+        terhadap matematika.
+    </p>
+
+    <br>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>📅 Hari/Tanggal</h3>
+            <p>20 November 2026</p>
+        </div>
+
+        <div class="card">
+            <h3>⏰ Waktu</h3>
+            <p>08.00 WIT</p>
+        </div>
+
+        <div class="card">
+            <h3>📍 Tempat</h3>
+            <p>Gedung Aula PSDKU Universitas Pattimura, MBD</p>
+        </div>
+
+        <div class="card">
+            <h3>🎓 Peserta</h3>
+            <p>Siswa tingkat SMP</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- WAWANCARA -->
+<section id="wawancara">
+    <h2>Hasil Wawancara Bersama Sindi Laitera</h2>
+
+    <p>
+        Dalam wawancara ini, kami berbincang bersama Sindi
+        Laitera, salah satu panitia kegiatan KOMPAK Volume 1.
+        Wawancara ini membahas pengalaman, persiapan, tugas,
+        kendala, serta kesan dan pesan selama kegiatan berlangsung.
+    </p>
+
+    <br>
+
+    <div class="question">
+        <h3>1. Apa tugas Anda sebagai panitia dalam kegiatan KOMPAK?</h3>
+        <p>
+            Jawaban: Sebagai panitia, tugas saya adalah membantu
+            mempersiapkan dan menjalankan kegiatan KOMPAK agar
+            dapat berjalan dengan baik. Kami juga bekerja sama
+            dalam mengatur kebutuhan kegiatan, membantu peserta,
+            serta memastikan setiap kegiatan berjalan sesuai
+            dengan rencana.
+        </p>
+    </div>
+
+    <div class="question">
+        <h3>2. Bagaimana persiapan panitia sebelum kegiatan KOMPAK dilaksanakan?</h3>
+        <p>
+            Jawaban: Persiapan dilakukan dengan mengadakan rapat
+            bersama panitia untuk membahas pembagian tugas,
+            perlengkapan, tempat kegiatan, serta kebutuhan peserta.
+            Kami berusaha mempersiapkan semuanya dengan baik
+            agar kegiatan dapat berjalan lancar.
+        </p>
+    </div>
+
+    <div class="question">
+        <h3>3. Apa saja kendala yang dihadapi panitia selama persiapan kegiatan?</h3>
+        <p>
+            Jawaban: Salah satu kendala yang dihadapi adalah
+            mengatur waktu dan menyelesaikan berbagai persiapan
+            dalam waktu yang bersamaan. Selain itu, komunikasi
+            dan koordinasi antarpanitia juga menjadi hal penting.
+            Namun, semua kendala tersebut berusaha diselesaikan
+            melalui kerja sama dan saling membantu.
+        </p>
+    </div>
+
+    <div class="question">
+        <h3>4. Bagaimana kerja sama antara sesama panitia dalam menyukseskan KOMPAK?</h3>
+        <p>
+            Jawaban: Kerja sama antarpanitia dilakukan dengan
+            saling berkomunikasi, membantu satu sama lain,
+            dan bertanggung jawab terhadap tugas masing-masing.
+            Dengan adanya kerja sama yang baik, pekerjaan
+            menjadi lebih mudah dan kegiatan dapat terlaksana
+            dengan lancar.
+        </p>
+    </div>
+
+    <div class="question">
+        <h3>5. Apa pengalaman paling berkesan selama menjadi panitia?</h3>
+        <p>
+            Jawaban: Pengalaman paling berkesan adalah ketika
+            melihat para peserta mengikuti perlombaan dengan
+            penuh semangat. Selain itu, saya mendapatkan banyak
+            pengalaman baru, belajar bekerja dalam tim, dan
+            mengenal banyak orang melalui kegiatan KOMPAK ini.
+        </p>
+    </div>
+
+    <div class="question">
+        <h3>6. Apa kesan dan pesan Anda setelah kegiatan KOMPAK selesai?</h3>
+        <p>
+            Jawaban: Kesan saya, kegiatan KOMPAK merupakan
+            pengalaman yang sangat berharga karena memberikan
+            banyak pelajaran dan pengalaman baru. Pesan saya,
+            semoga kegiatan KOMPAK dapat terus dilaksanakan
+            pada tahun-tahun berikutnya dengan lebih baik,
+            semakin banyak peserta yang ikut berpartisipasi,
+            dan semakin sukses ke depannya.
+        </p>
+    </div>
+
+    <div class="question">
+        <h3>7. Apa harapan Anda untuk kegiatan KOMPAK selanjutnya?</h3>
+        <p>
+            Jawaban: Harapan saya, semoga KOMPAK dapat menjadi
+            kegiatan yang terus berkembang dan memberikan
+            manfaat bagi para pelajar. Semoga kegiatan ini
+            dapat meningkatkan minat belajar matematika serta
+            menjadi kesempatan bagi siswa untuk mengembangkan
+            kemampuan dan prestasi mereka.
+        </p>
+    </div>
+</section>
+
+<!-- TUJUAN -->
+<section id="tujuan">
+    <h2>Tujuan Kegiatan KOMPAK</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>📚 Semangat Belajar</h3>
+            <p>
+                Meningkatkan semangat belajar matematika
+                bagi para pelajar.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🧠 Berpikir Kritis</h3>
+            <p>
+                Mengembangkan kemampuan berpikir logis,
+                kritis, dan kreatif.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🏆 Kompetisi Sehat</h3>
+            <p>
+                Membangun persaingan yang positif
+                antarpelajar.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🌟 Mengembangkan Potensi</h3>
+            <p>
+                Memberikan kesempatan kepada pelajar
+                untuk menunjukkan kemampuannya.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- DOKUMENTASI -->
+<section id="galeri">
+    <h2>Dokumentasi Kegiatan KOMPAK</h2>
+
+    <p style="text-align:center; margin-bottom:25px;">
+        Beberapa dokumentasi kegiatan KOMPAK Volume 1.
+    </p>
+
+    <div class="gallery">
+        <img src="kompak foto 1.jpeg" alt="Dokumentasi KOMPAK 1">
+        <img src="kompak foto 2.jpeg" alt="Dokumentasi KOMPAK 2">
+        <img src="kompak foto 3.jpeg" alt="Dokumentasi KOMPAK 3">
+        <img src="kompak foto 3.jpeg" alt="Dokumentasi KOMPAK 4">
+    </div>
+</section>
+
+<!-- WEBSITE PRODI -->
+<div class="website-prodi">
+    <h2>Website Program Studi Pendidikan Matematika</h2>
+
+    <p>
+        Kunjungi website resmi Program Studi Pendidikan
+        Matematika PSDKU Universitas Pattimura Kabupaten
+        Maluku Barat Daya untuk mendapatkan informasi
+        lebih lanjut.
+    </p>
+
+    <a href="https://matek-mbd.psdku.unpatti.ac.id/"
+       target="_blank">
+       Kunjungi Website Prodi
+    </a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <h3>WAWANCARA PANITIA KOMPAK VOLUME 1</h3>
+
+    <p>Kompetisi Matematika Pelajar Kepulauan</p>
+    <p>Program Studi Pendidikan Matematika</p>
+    <p>PSDKU Universitas Pattimura</p>
+    <p>Kabupaten Maluku Barat Daya</p>
+
+    <br>
+
+
+
+</body>
+</html>
+```
